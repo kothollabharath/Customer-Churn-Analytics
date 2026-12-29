@@ -1,0 +1,4 @@
+InternetService,Customers,Churned,Retained,ChurnRatePct,RetentionRatePct
+DSL,2421,459,1962,18.9591,81.0409
+Fiber optic,3096,1297,1799,41.8928,58.1072
+No,1526,113,1413,7.4050,92.5950

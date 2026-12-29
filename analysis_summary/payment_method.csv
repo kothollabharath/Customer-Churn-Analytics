@@ -1,0 +1,5 @@
+PaymentMethod,Customers,Churned,Retained,ChurnRatePct,RetentionRatePct
+Electronic check,2365,1071,1294,45.2854,54.7146
+Mailed check,1612,308,1304,19.1067,80.8933
+Bank transfer (automatic),1544,258,1286,16.7098,83.2902
+Credit card (automatic),1522,232,1290,15.2431,84.7569

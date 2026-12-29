@@ -1,0 +1,16 @@
+Contract,InternetService,TechSupport,Customers,Churned,Retained,ChurnRatePct,RetentionRatePct
+Month-to-month,DSL,No,884,317,567,35.8597,64.1403
+Month-to-month,DSL,Yes,339,77,262,22.7139,77.2861
+Month-to-month,Fiber optic,No,1796,1033,763,57.5167,42.4833
+Month-to-month,Fiber optic,Yes,332,129,203,38.8554,61.1446
+Month-to-month,No,No internet service,524,99,425,18.8931,81.1069
+One year,DSL,No,244,24,220,9.8361,90.1639
+One year,DSL,Yes,326,29,297,8.8957,91.1043
+One year,Fiber optic,No,313,58,255,18.5304,81.4696
+One year,Fiber optic,Yes,226,46,180,20.3540,79.6460
+One year,No,No internet service,364,9,355,2.4725,97.5275
+Two year,DSL,No,115,4,111,3.4783,96.5217
+Two year,DSL,Yes,513,8,505,1.5595,98.4405
+Two year,Fiber optic,No,121,10,111,8.2645,91.7355
+Two year,Fiber optic,Yes,308,21,287,6.8182,93.1818
+Two year,No,No internet service,638,5,633,0.7837,99.2163

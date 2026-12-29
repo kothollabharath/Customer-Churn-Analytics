@@ -1,0 +1,10 @@
+{
+  "input_rows": 7043,
+  "input_columns": 21,
+  "duplicate_rows": 0,
+  "duplicate_ids": 0,
+  "blank_total_charges": 11,
+  "zero_tenure_blank_filled": 11,
+  "output_rows": 7043,
+  "remaining_missing_cells": 0
+}

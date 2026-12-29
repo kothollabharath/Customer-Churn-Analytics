@@ -1,0 +1,6 @@
+InternetService,TechSupport,Customers,Churned,Retained,ChurnRatePct,RetentionRatePct
+DSL,No,1243,345,898,27.7554,72.2446
+DSL,Yes,1178,114,1064,9.6774,90.3226
+Fiber optic,No,2230,1101,1129,49.3722,50.6278
+Fiber optic,Yes,866,196,670,22.6328,77.3672
+No,No internet service,1526,113,1413,7.4050,92.5950
